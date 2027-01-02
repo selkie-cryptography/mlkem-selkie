@@ -35,7 +35,7 @@ jobs:
       - uses: taiki-e/install-action@25f51f6b1bf4e18876107cece836f4f77ac17c8c  # v2.90.7
         with:
           tool: cargo-llvm-cov
-      - uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266  # v2
+      - uses: Swatinem/rust-cache@40880b8e0c0c94957362ab1608d2c2b424e2f026  # v2
       - name: Collect coverage (lib + integration tests, internals exposed)
         run: cargo llvm-cov --locked --features expose-internals --lcov --output-path lcov.info
       - name: Gate on coverage floor

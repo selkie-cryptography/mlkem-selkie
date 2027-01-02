@@ -53,7 +53,7 @@ jobs:
       - if: matrix.arch == 'x86_64'
         run: sudo apt-get update && sudo apt-get install -y mold
       - uses: mozilla-actions/sccache-action@fc920bf0ec8de6ee65d409111f7ec508035751ba  # v0.0.11
-      - uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266  # v2
+      - uses: Swatinem/rust-cache@40880b8e0c0c94957362ab1608d2c2b424e2f026  # v2
       - name: Mutate only the PR diff
         # `-j` matches each runner's actual vCPU count on the free plan
         # (ubuntu-latest = 2, macos-latest M1 = 3). mold is x86_64 only.
@@ -140,7 +140,7 @@ jobs:
       - if: matrix.arch == 'x86_64'
         run: sudo apt-get update && sudo apt-get install -y mold
       - uses: mozilla-actions/sccache-action@fc920bf0ec8de6ee65d409111f7ec508035751ba  # v0.0.11
-      - uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266  # v2
+      - uses: Swatinem/rust-cache@40880b8e0c0c94957362ab1608d2c2b424e2f026  # v2
       - name: Run one mutation shard
         # `--shard i/N` splits the mutant set into N groups by index (N is
         # per-arch, see the matrix comment above); each shard's outputs are
